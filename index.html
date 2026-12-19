@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>URGenie</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="common/css/reset.css">
+    <link rel="stylesheet" href="common/css/style.css">
+
+    <script src="common/js/jquery-1.11.0.min.js"></script>
+    <script src="common/js/splitting.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="common/js/projects.js"></script>
+    <script src="common/js/script.js"></script>
+</head>
+<body>
+    <div id="wrap">
+        <header id="header" class="header">
+            <div class="inner">
+                <h1 class="logo"><a href="">URGenie</a></h1>
+                <div class="gnb">
+                    <nav id="nav" class="nav">
+                        <ul class="depth1">
+                            <li>
+                                <a href="#about" class="depth1_tit">About</a>
+                            </li>
+                            <li>
+                                <a href="#skills" class="depth1_tit">Skills</a>
+                            </li>
+                            <li>
+                                <a href="#education" class="depth1_tit">Education</a>
+                            </li>
+                            <li>
+                                <a href="#portfolio" class="depth1_tit">Projects</a>
+                            </li>  
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <div class="container" id="container">
+            <div class="section_box" id="hero">
+                <div class="inner">
+                    <div class="hero_info">
+                        <p class="hero_name">안녕하세요, <span class="name">김유진</span>입니다.</p>
+                        <h2 class="hero_tit">디자인을 이해하고<br>꼼꼼하게 구현하는<br>프런트엔드 개발자</h2>
+                        <p class="hero_txt">다양한 교육과 퍼블리싱 작업에서 쌓은 경험을 바탕으로<br class="pc_only"> 보기 좋고 쓰기 편한 화면을 만듭니다.</p>
+                        <div class="hero_btns">
+                            <a href="#portfolio" class="bye_link dark">프로젝트 보기</a>
+                            <a href="https://github.com/yjk1101" target="_blank" rel="noopener" class="bye_link"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+                        </div>
+                    </div>
+                    <div class="hero_visual" aria-hidden="true">
+                        <div class="hero_win win_back">
+                            <div class="win_frame"><img src="common/img/po_ringring.webp" alt=""></div>
+                        </div>
+                        <div class="hero_win win_main">
+                            <div class="win_frame"><img src="common/img/po_movie.webp" alt=""></div>
+                        </div>
+                        <div class="hero_win win_front">
+                            <div class="win_frame"><img src="common/img/po_bookstore.webp" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section_box" id="about">
+                <div class="inner">
+                    <h3 class="section_tit" data-splitting>About</h3>
+                    <div class="abt_list">
+                        <div class="abt_item">
+                            <div class="abt_item_img"><img src="common/img/about_01.jpg" alt=""></div>
+                            <div class="abt_item_info">
+                                <span class="abt_item_tit">A Responsible Action</span>
+                                <span class="abt_item_txt">항상 책임감을 가지고 최선을 다하겠습니다.</span>
+                                <span class="abt_item_exp">택배 사이트 3곳 퍼블리싱 전체 담당</span>
+                            </div>
+                        </div> 
+                        <div class="abt_item">
+                            <div class="abt_item_img"><img src="common/img/about_02.jpg" alt=""></div>
+                            <div class="abt_item_info">
+                                <span class="abt_item_tit">A Cooperative Attitude</span>
+                                <span class="abt_item_txt">동료들과 열린 태도로 소통하고 협력하겠습니다.</span>
+                                <span class="abt_item_exp">4인 팀 프로젝트 3회, 팀장 1회</span>
+                            </div>
+                        </div> 
+                        <div class="abt_item">
+                            <div class="abt_item_img"><img src="common/img/about_03.jpg" alt=""></div>
+                            <div class="abt_item_info">
+                                <span class="abt_item_tit">A Passionate Person</span>
+                                <span class="abt_item_txt">높은 퀄리티를 위해 고민하고 연구하겠습니다.</span>
+                                <span class="abt_item_exp">UI/UX 디자인 교육과정 1등, 최우수상</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section_box" id="skills">
+                <div class="inner">
+                    <h3 class="section_tit" data-splitting>Skills</h3>
+                    <div class="skill_list_box">
+                        <div class="line_box">
+                            <div class="line_gray"></div>
+                            <div class="line_blue"></div>
+                            <div class="line_bullet"></div>
+                        </div>
+                        <div class="skill_list">
+                            <div class="skill_item">
+                                <div class="skill_item_inner">
+                                    <div class="skill_tit"><img src="common/img/skills_language.svg" alt=""></div>
+                                    <div class="skill_info">
+                                        <p class="skill_info_tit">Language</p>
+                                        <ul class="skill_info_txt">
+                                            <li><span>JavaScript, HTML, CSS</span></li>
+                                            <li><span>시맨틱 마크업을 신경 써서 작성해요.</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill_item">
+                                <div class="skill_item_inner">
+                                    <div class="skill_tit"><img src="common/img/skills_framework.svg" alt=""></div>
+                                    <div class="skill_info">
+                                        <p class="skill_info_tit">Framework</p>
+                                        <ul class="skill_info_txt">
+                                            <li><span>React, Vite, Redux, GSAP</span></li>
+                                            <li><span>컴포넌트 단위로 생각하고 상태를 단순하게 유지해요.</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill_item">
+                                <div class="skill_item_inner">
+                                    <div class="skill_tit"><img src="common/img/skills_styling.svg" alt=""></div>
+                                    <div class="skill_info">
+                                        <p class="skill_info_tit">Styling</p>
+                                        <ul class="skill_info_txt">
+                                            <li><span>Bootstrap, SCSS, Tailwind</span></li>
+                                            <li><span>디자인 토큰 기반으로 일관된 UI를 만들어요.</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill_item">
+                                <div class="skill_item_inner">
+                                    <div class="skill_tit"><img src="common/img/skills_tooling.svg" alt=""></div>
+                                    <div class="skill_info">
+                                        <p class="skill_info_tit">Tooling</p>
+                                        <ul class="skill_info_txt">
+                                            <li><span>Git, Figma, Vercel</span></li>
+                                            <li><span>배포와 테스트까지 스스로 챙길 수 있어요.</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section_box" id="education">
+                <div class="inner">
+                    <h3 class="section_tit" data-splitting>Education</h3>
+                    <ul class="edu_list">
+                        <li class="edu_item">
+                            <div class="edu_when">
+                                <p class="edu_date">2026.08 ~ 2027.01 (종강 예정)</p>
+                                <p class="edu_org">MBC아카데미컴퓨터교육센터</p>
+                            </div>
+                            <div class="edu_info">
+                                <p class="edu_tit">기업맞춤형 AI+X 융복합 인재 양성 과정</p>
+                                <p class="edu_txt">AI에 필요한 기술을 단계별로 학습하여 내 분야의 경력과 AI 기술을 활용한 실무형 AI 인재로 성장하는 과정입니다. 파이썬 기반 데이터 분석 및 시각화, 인공지능 모델링, OpenAPI를 활용한 생성형 AI, 프레임워크를 활용한 웹서비스 개발 과정을 학습합니다.</p>
+                            </div>
+                        </li>
+                        <li class="edu_item">
+                            <div class="edu_when">
+                                <p class="edu_date">2020.02 ~ 2020.07</p>
+                                <p class="edu_org">연세IT미래교육원</p>
+                            </div>
+                            <div class="edu_info">
+                                <p class="edu_tit">스마트기기 반응형 UI/UX 디자인전문가</p>
+                                <p class="edu_award">교육과정 1등 · 최우수상 수상</p>
+                                <p class="edu_txt">사용자의 이용 행태와 트렌드 및 기술 환경을 분석하고, 새로운 사용자 경험(UX) 모델을 제시하여 이를 현실화할 수 있는 UI/UX 콘셉트 기획, HTML과 CSS를 활용한 콘텐츠 제작, 프로그래밍 언어로 각 업무에 맞는 소프트웨어 기능을 설계, 구현 및 테스트하는 능력을 함양합니다.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section_box" id="portfolio">
+                <div class="port_slide_box">
+                    <div class="port_slide_container">
+                        <div class="inner">
+                            <h3 class="section_tit" data-splitting>Projects</h3>
+                            <div class="port_paging"></div>
+                        </div>
+                        <div class="port_slide_wrapper">
+                            <!-- 내용은 common/js/projects.js에서 수정 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section_box" id="goodbye">
+                <div class="inner">
+                    <h3 class="section_tit" data-splitting>Thank you</h3>
+                    <p class="section_tit_txt">끝까지 봐주셔서 감사합니다. <br class="mb_only">함께 일할 날을 기다리겠습니다.</p>
+                    <div class="bye_btns">
+                        <a href="#wrap" class="bye_link dark">처음으로</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer id="footer" class="footer">
+            <div class="inner">
+                <div class="footer_logo"><a href="#">URGenie</a></div>
+                <p class="footer_copy">COPYRIGHT &copy; 2026 URGenie ALL RIGHTS RESERVED</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
