@@ -166,13 +166,13 @@ $(function(){
 
 
 
-    //education
+    //experience
     mm.add('(prefers-reduced-motion: no-preference)', () => {
 
-        if($('#education').length > 0) {
-            gsap.from('#education .section_tit .char', {
+        if($('#experience').length > 0) {
+            gsap.from('#experience .section_tit .char', {
                 opacity: 0, ease:'none', stagger:{each:0.1},
-                scrollTrigger: {trigger:'#education .section_tit', start:'0% 100%', end:'0% 60%', scrub:2}
+                scrollTrigger: {trigger:'#experience .section_tit', start:'0% 100%', end:'0% 60%', scrub:2}
             });
 
             gsap.utils.toArray('.edu_list .edu_item').forEach(item => {
