@@ -23,7 +23,7 @@ const projects = [
             '일기 쓰기 등 API 연결 및 공통 UI 정리',
         ],
         site: 'https://drewary-frontend-ntfw.onrender.com/',
-        github: 'https://github.com/vpfjt567/Drawry',
+        github: 'https://github.com/yjk1101/drewary',
     },
     {
         title: '따릉이 수요 예측',
