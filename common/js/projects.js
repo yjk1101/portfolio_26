@@ -18,7 +18,7 @@ const projects = [
         stack: 'React, Redux, Tailwind, FastAPI, Supabase, OpenAI API',
         desc: '일기를 쓰면 그림을 그려주고, 한 주의 일기를 만화로 만들어 친구와 나누는 서비스',
         work: [
-            '프런트엔드 담당',
+            '프론트엔드 담당',
             '메인, 로그인, 마이페이지, 일기 쓰기, 친구 추가 등 화면 구현',
             '일기 쓰기 등 API 연결 및 공통 UI 정리',
         ],
