@@ -10,8 +10,7 @@
 const projects = [
     {
         title: 'AI 그림일기',
-        image: 'po_drewary.png',
-        focus: '47%',
+        image: 'po_drewary.webp',
         phone: 'phone_drewary.png',
         type: '생성형 AI 웹 / 4인 팀 프로젝트',
         period: '2026.12 (4주)',
@@ -71,6 +70,7 @@ const projects = [
     {
         title: '합동택배',
         image: 'po_04.png',
+        focus: '22%',
         type: '상용 서비스 웹 / 회사 프로젝트',
         period: '4주',
         stack: 'HTML, CSS, JavaScript',
@@ -150,7 +150,7 @@ $(function(){
 
     const slide = (item) => {
         const image = item.image
-            ? `<img src="common/img/${item.image}" alt=""${item.focus ? ` style="object-position:${item.focus} 50%"` : ''}>`
+            ? `<img src="common/img/${item.image}" alt=""${item.focus ? ` style="object-position:${item.focus} 0"` : ''}>`
             : `<div class="port_empty">${item.notice || '이미지 준비 중'}</div>`;
         const phone = item.phone ? `<div class="port_phone"><img src="common/img/${item.phone}" alt=""></div>` : '';
         const work = `<ul>${item.work.map(text => `<li>${text}</li>`).join('')}</ul>`;

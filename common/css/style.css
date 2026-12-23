@@ -113,15 +113,12 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
 @media all and (max-width:500px){
     .header .inner .logo a {height:26px; font-size:20px;}
     .header .inner .gnb .nav > ul > li {margin-left:14px;}
-    .header .inner .gnb .nav > ul > li > a {font-size:14px;}
+    .header .inner .gnb .nav > ul > li > a {font-size:13px;}
 }
-@media all and (max-width:380px) {
-    .header .inner .gnb .nav > ul > li {margin-left:11px;}
-}
-@media all and (max-width:320px) {
-    .header .inner .logo a {height:22px; font-size:17px;}
-    .header .inner .gnb .nav > ul > li {margin-left:7px;}
-    .header .inner .gnb .nav > ul > li > a {font-size:12px;}
+/* 메뉴 자리가 모자란 폭에서는 로고 글자를 숨기고 구름만 남김 */
+@media all and (max-width:389px) {
+    .header .inner .logo a {gap:0; font-size:0;}
+    .header .inner .logo a::before {width:30px;}
 }
 
 
@@ -171,7 +168,7 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
     .hero_visual {max-width:600px; margin:50px auto 0;}
 }
 @media all and (max-width:767px){
-    #hero {padding-top:100px;}
+    #hero {padding-top:120px;}
     .hero_name {font-size:16px;}
     .hero_tit {margin-top:8px; font-size:32px;}
     .hero_txt {margin-top:14px; font-size:15px;}
@@ -351,7 +348,7 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
 .port_slide .inner :is(.port_left, .port_img)::before {content:''; position:absolute; top:var(--gap); left:var(--gap); right:0; bottom:0; border-radius:var(--radius); background:var(--sky-2);}
 .port_frame {position:relative; display:flex; flex-direction:column; height:100%; overflow:hidden; border-radius:var(--radius); background:#fff; box-shadow:0 10px 28px rgba(22, 50, 74, 0.18);}
 .port_frame::before {flex:none;}
-.port_frame > img {display:block; flex:1; width:100%; min-height:0; object-fit:cover;}
+.port_frame > img {display:block; flex:1; width:100%; min-height:0; object-fit:cover; object-position:top;}
 /* 반응형 프로젝트: 오른쪽 아래에 겹친 휴대폰 화면 */
 .port_phone {position:absolute; right:0; bottom:0; height:64%; aspect-ratio:469/975; box-sizing:border-box; overflow:hidden; border:5px solid var(--ink); border-radius:20px; background:var(--ink); box-shadow:0 12px 26px rgba(22, 50, 74, 0.32);}
 .port_phone > img {display:block; width:100%; height:100%; border-radius:14px; object-fit:cover; object-position:top;}
@@ -406,7 +403,9 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
 }
 @media all and (max-width:1024px){
     #portfolio {padding:var(--sp-section) 0; scroll-margin-top:40px;}
+    #portfolio .section_tit {text-align:center;}
     .port_slide_box .port_slide_container {height:auto; display:block;}
+    .port_slide_box .port_slide_container > .inner {width:auto;}
     .port_slide_box .port_slide_container .inner .port_notice_fix {display:none;}
     .port_slide_box .port_slide_container .port_slide_wrapper {display: block; transform: translate(0, 0px) !important;}
     .port_slide_box .port_slide_container .port_slide_wrapper .port_slide {display: block; height: auto;} 
@@ -417,7 +416,7 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
     .port_slide .inner .port_right > .port_img {display:block; width:100%; order:2;}
     .port_slide .inner .port_img {--gap:14px;}
     .port_img .port_frame {height:auto;}
-    .port_img .port_frame > img {flex:none; height:auto;}
+    .port_img .port_frame > img {flex:none; height:auto; aspect-ratio:16/9;} /* 원본 비율이 달라도 같은 크기로 */
     .port_slide .inner .port_right .port_info_box {order:3; width:100%; padding-bottom:0; margin-top:32px;}
     .port_slide .inner .port_right .port_info_box .port_info_tit {margin-top:0; margin-bottom:24px;}
     .port_slide .inner .port_right .port_info_box .port_info li dl {margin-bottom:10px;}
@@ -427,7 +426,7 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
     .port_slide.detail .inner .port_right .port_info_box .port_info_tit {margin-bottom:24px;}
     .port_slide.detail .inner .port_right .port_info_box .links {position:static; margin-top:30px;}
     .port_slide.detail .inner .port_right .port_info_box .links .link {margin-top:0;}
-    .port_slide .inner .port_img .port_empty {height:auto; aspect-ratio:16/10;}
+    .port_slide .inner .port_img .port_empty {flex:none; height:auto; aspect-ratio:16/9;}
 }
 @media all and (max-width:767px){
     .port_slide .inner .port_right .port_paging_box .port_num {font-size: 50px; line-height: 42px;}
@@ -440,7 +439,7 @@ body {font-family: 'Pretendard Variable'; color:var(--ink); font-weight: 400;}
     .port_slide .inner .port_right .port_info_box .port_info li dl dt {width:75px; line-height: 35px;}
     .port_slide .inner .port_right .port_info_box .port_info li dl dd {width:calc(100% - 75px); line-height: 35px;}
     .port_slide .inner .port_right .port_info_box .port_info li dl dd .pc2 {display:block !important;}
-    .port_slide .inner .port_right .port_info_box .link {width:132px; height:40px; line-height:38px; margin-top:20px;}
+    .port_slide .inner .port_right .port_info_box .link {width:132px; height:44px; line-height:42px; margin-top:20px;}
     .port_slide.detail .inner .port_right .port_info_box .port_info_tit {margin-bottom:20px;}
     .port_slide.detail .inner .port_right .port_info_box .port_info li dl {margin-bottom:0;}
     .port_slide.detail .inner .port_right .port_info_box .port_info li dl :is(dt, dd) {line-height:24px; padding:5px 0;}
