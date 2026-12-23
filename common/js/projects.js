@@ -69,8 +69,7 @@ const projects = [
     },
     {
         title: '합동택배',
-        image: 'po_04.png',
-        focus: '22%',
+        image: 'po_hdexp.webp',
         type: '상용 서비스 웹 / 회사 프로젝트',
         period: '4주',
         stack: 'HTML, CSS, JavaScript',
@@ -85,7 +84,7 @@ const projects = [
     },
     {
         title: '아이콘택배',
-        image: 'po_03.png',
+        image: 'po_icon.webp',
         phone: 'phone_icon.jpg',
         type: '상용 서비스 웹 / 회사 프로젝트',
         period: '4주',
@@ -101,7 +100,7 @@ const projects = [
     },
     {
         title: '경동택배',
-        image: 'po_02.png',
+        image: 'po_kdexp.webp',
         phone: 'phone_kdexp.jpg',
         type: '상용 서비스 웹 / 회사 프로젝트',
         period: '4주',
