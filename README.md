@@ -1,7 +1,7 @@
 # URGenie : 포트폴리오
 
 디자인을 이해하고 꼼꼼하게 구현하는 프론트엔드 개발자 김유진의 포트폴리오 사이트입니다.
-소개, 기술, 교육, 프로젝트 8개를 한 페이지에 담았습니다.
+소개, 기술, 경력과 교육, 프로젝트 8개를 한 페이지에 담았습니다.
 
 ## 사용 기술
 
@@ -35,14 +35,14 @@
 
 | 프로젝트 | 유형 | 링크 |
 |---|---|---|
-| AI 그림일기 (개발 중) | 반응형 웹, 4인 팀 | [GitHub](https://github.com/vpfjt567/Drawry) |
-| 따릉이 수요 예측 | 반응형 웹, 4인 팀 | [사이트](https://ringring-kyj.streamlit.app/) / [GitHub](https://github.com/yjk1101/ringring) |
-| 영화 예매 사이트 | PC웹, 4인 팀 (팀장) | [사이트](https://movie-project-1-0.onrender.com/) / [GitHub](https://github.com/moviemoviee/movie) |
-| Book Store | PC웹, 개인 | [사이트](https://yjk1101.github.io/bookstore/) / [GitHub](https://github.com/yjk1101/bookstore) |
-| 합동택배 | PC웹 | [사이트](https://hdexp.co.kr/index.do) |
-| 아이콘택배 | 반응형 웹 | [사이트](https://1con.co.kr/) |
-| 경동택배 | PC웹, 모바일웹 | [사이트](https://kdexp.com/index.do) |
-| 한동대도서관 | 반응형 웹 | [사이트](https://library.handong.edu/) |
+| AI 그림일기 | 생성형 AI 웹, 4인 팀 | [사이트](https://drewary-frontend-ntfw.onrender.com/) / [GitHub](https://github.com/yjk1101/drewary) |
+| 따릉이 수요 예측 | ML 서빙 웹, 4인 팀 | [사이트](https://ringring-kyj.streamlit.app/) / [GitHub](https://github.com/yjk1101/ringring) |
+| 영화 예매 사이트 | SSR 기반 웹, 4인 팀 (팀장) | [사이트](https://movie-project-1-0.onrender.com/) / [GitHub](https://github.com/moviemoviee/movie) |
+| Book Store | OpenAPI 연동 웹, 개인 | [사이트](https://yjk1101.github.io/bookstore/) / [GitHub](https://github.com/yjk1101/bookstore) |
+| 합동택배 | 상용 서비스 웹, 회사 | [사이트](https://hdexp.co.kr/index.do) |
+| 아이콘택배 | 상용 서비스 웹, 회사 | [사이트](https://1con.co.kr/) |
+| 경동택배 | 상용 서비스 웹, 회사 | [사이트](https://kdexp.com/index.do) |
+| 한동대도서관 | 상용 서비스 웹, 회사 | [사이트](https://library.handong.edu/) |
 
 ## 폴더 구조
 
@@ -74,7 +74,7 @@ portfolio_renewal
     title: '프로젝트 이름',
     image: '이미지 파일 이름',       // common/img 폴더에 넣습니다
     phone: '모바일 화면 파일 이름',  // 반응형일 때만 적습니다
-    type: '반응형 웹 / 개인 프로젝트',
+    type: '정적 웹 / 개인 프로젝트',
     period: '2026.12 (4주)',
     stack: 'HTML, CSS, JavaScript',
     desc: '프로젝트 설명',
